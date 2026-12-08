@@ -1,1 +1,797 @@
 
+/* =========================================
+   WORLD CUP SIMULATOR
+   Main stylesheet
+   ========================================= */
+
+
+/* 1. DESIGN VARIABLES */
+
+:root {
+    --burgundy: #35151F;
+    --wine: #642B3B;
+    --cream: #F5EFE5;
+    --cream-dark: #EAE0D4;
+    --gold: #C6A66B;
+    --blush: #E8DCD0;
+    --charcoal: #292326;
+    --muted: #766B68;
+    --white: #FFFCF8;
+
+    --heading-font: 'Playfair Display', Georgia, serif;
+    --body-font: 'DM Sans', Arial, sans-serif;
+}
+
+
+/* 2. GLOBAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--charcoal);
+    font-family: var(--body-font);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+.upload-area:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 4px;
+}
+
+
+/* 3. NAVIGATION */
+
+.site-header {
+    min-height: 82px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    border-bottom: 1px solid rgba(53, 21, 31, 0.12);
+}
+
+.logo {
+    color: var(--burgundy);
+    font-family: var(--heading-font);
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--wine);
+}
+
+.logo .logo-dot {
+    color: var(--gold);
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+}
+
+.main-nav a {
+    color: var(--charcoal);
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.main-nav a:hover {
+    color: var(--wine);
+}
+
+.header-label {
+    color: var(--wine);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+
+/* 4. HERO SECTION */
+
+.hero {
+    min-height: 560px;
+    padding: 85px 10% 65px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 65px;
+    position: relative;
+}
+
+.hero-content {
+    max-width: 590px;
+}
+
+.eyebrow {
+    color: var(--wine);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1.6;
+    margin-bottom: 19px;
+}
+
+.hero h1 {
+    color: var(--burgundy);
+    font-family: var(--heading-font);
+    font-size: clamp(58px, 7vw, 91px);
+    font-weight: 700;
+    letter-spacing: -4px;
+    line-height: 0.99;
+    margin-bottom: 25px;
+}
+
+.hero h1 span,
+.about-section h2 span {
+    color: var(--wine);
+    font-style: italic;
+}
+
+.hero-description {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 440px;
+    margin-bottom: 31px;
+}
+
+.primary-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 24px;
+    background-color: var(--burgundy);
+    color: var(--cream);
+    padding: 15px 21px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.primary-button:hover {
+    background-color: var(--wine);
+    transform: translateY(-2px);
+}
+
+.primary-button span {
+    color: var(--gold);
+    font-size: 17px;
+}
+
+
+/* 5. HERO VISUAL */
+
+.hero-visual {
+    width: 100%;
+}
+
+.hero-image-placeholder {
+    min-height: 340px;
+    background-color: var(--blush);
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-image-placeholder::before,
+.hero-image-placeholder::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(100, 43, 59, 0.13);
+    border-radius: 50%;
+}
+
+.hero-image-placeholder::before {
+    width: 260px;
+    height: 260px;
+}
+
+.hero-image-placeholder::after {
+    width: 190px;
+    height: 190px;
+}
+
+.illustration-label {
+    position: absolute;
+    top: 18px;
+    left: 20px;
+    color: var(--wine);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.football-symbol {
+    font-size: 105px;
+    z-index: 1;
+    filter: grayscale(0.7);
+}
+
+.image-caption {
+    color: var(--muted);
+    font-family: var(--heading-font);
+    font-size: 13px;
+    font-style: italic;
+    margin-top: 13px;
+}
+
+.hero-index {
+    position: absolute;
+    bottom: 22px;
+    right: 10%;
+    color: var(--wine);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+
+/* 6. TOURNAMENT STATISTICS */
+
+.statistics-section {
+    background-color: var(--burgundy);
+    color: var(--cream);
+    padding: 75px 10%;
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.statistics-section .eyebrow {
+    color: var(--gold);
+}
+
+.section-heading h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+.section-heading > p:last-child {
+    color: #D8C9C4;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid rgba(245, 239, 229, 0.2);
+}
+
+.stat-card {
+    padding: 30px 20px 15px 0;
+    border-right: 1px solid rgba(245, 239, 229, 0.2);
+    margin-right: 24px;
+}
+
+.stat-card:last-child {
+    border-right: none;
+    margin-right: 0;
+}
+
+.stat-number {
+    display: block;
+    color: var(--gold);
+    font-family: var(--heading-font);
+    font-size: 54px;
+    line-height: 1.2;
+    margin-bottom: 9px;
+}
+
+.stat-label {
+    display: block;
+    color: var(--cream);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    color: #D8C9C4;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* 7. DATASET SECTION */
+
+.dataset-section {
+    padding: 100px 10%;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: start;
+    gap: 75px;
+}
+
+.dataset-intro {
+    padding-top: 20px;
+}
+
+.dataset-intro h2 {
+    color: var(--burgundy);
+    font-family: var(--heading-font);
+    font-size: clamp(37px, 4vw, 52px);
+    font-weight: 600;
+    letter-spacing: -1.8px;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.dataset-intro > p:last-child {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 350px;
+}
+
+
+/* 8. DATASET PANEL */
+
+.dataset-panel {
+    background-color: var(--white);
+    border: 1px solid rgba(53, 21, 31, 0.1);
+    border-radius: 5px;
+    padding: 32px;
+    box-shadow: 0 12px 35px rgba(53, 21, 31, 0.045);
+}
+
+.panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.panel-heading .eyebrow {
+    margin-bottom: 5px;
+}
+
+.panel-heading h3 {
+    color: var(--burgundy);
+    font-family: var(--heading-font);
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.file-type-label {
+    background-color: var(--cream);
+    color: var(--wine);
+    padding: 7px 10px;
+    border-radius: 3px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+
+/* 9. SUGGESTED DATASETS */
+
+.suggested-datasets {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.dataset-option {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px;
+    background-color: var(--cream);
+    border: 1px solid transparent;
+    border-radius: 4px;
+    text-align: left;
+    cursor: pointer;
+    transition: border-color 0.2s ease,
+                background-color 0.2s ease;
+}
+
+.dataset-option:hover {
+    border-color: var(--gold);
+    background-color: #F0E6D9;
+}
+
+.dataset-option.selected {
+    border-color: var(--wine);
+    background-color: #F0E6D9;
+}
+
+.dataset-icon {
+    width: 40px;
+    height: 40px;
+    background-color: var(--blush);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    flex-shrink: 0;
+}
+
+.dataset-details {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    flex: 1;
+}
+
+.dataset-details strong {
+    color: var(--burgundy);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.dataset-details small {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.dataset-arrow {
+    color: var(--wine);
+    font-size: 17px;
+}
+
+
+/* 10. SELECTION FEEDBACK */
+
+.selection-feedback,
+.upload-feedback {
+    min-height: 20px;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+.selection-feedback.success,
+.upload-feedback.success {
+    color: #376C4B;
+}
+
+.selection-feedback.error,
+.upload-feedback.error {
+    color: #A33E3E;
+}
+
+
+/* 11. UPLOAD DIVIDER */
+
+.upload-divider {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin: 27px 0;
+}
+
+.upload-divider::before,
+.upload-divider::after {
+    content: "";
+    height: 1px;
+    background-color: var(--cream-dark);
+    flex: 1;
+}
+
+.upload-divider span {
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+    white-space: nowrap;
+}
+
+
+/* 12. CSV UPLOAD AREA */
+
+.upload-area {
+    min-height: 175px;
+    border: 1px dashed #C8B8AC;
+    border-radius: 4px;
+    background-color: #FCFAF6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    cursor: pointer;
+    transition: border-color 0.2s ease,
+                background-color 0.2s ease;
+}
+
+.upload-area:hover,
+.upload-area.drag-over {
+    border-color: var(--wine);
+    background-color: var(--cream);
+}
+
+.upload-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: var(--blush);
+    color: var(--wine);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.upload-area strong {
+    color: var(--burgundy);
+    font-size: 12px;
+}
+
+.upload-area > span:not(.upload-icon) {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.browse-text {
+    color: var(--wine);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.upload-area small {
+    color: #958984;
+    font-size: 9px;
+    margin-top: 5px;
+}
+
+
+/* 13. CONTINUE BUTTON */
+
+.continue-button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 18px;
+    background-color: var(--burgundy);
+    color: var(--cream);
+    border: none;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.continue-button:hover:not(:disabled) {
+    background-color: var(--wine);
+}
+
+.continue-button span {
+    color: var(--gold);
+    font-size: 17px;
+}
+
+.continue-button:disabled {
+    background-color: #B9ADB0;
+    cursor: not-allowed;
+}
+
+
+/* 14. ABOUT SECTION */
+
+.about-section {
+    background-color: var(--blush);
+    padding: 85px 10%;
+    text-align: center;
+}
+
+.about-section h2 {
+    color: var(--burgundy);
+    font-family: var(--heading-font);
+    font-size: clamp(38px, 5vw, 57px);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
+}
+
+.about-section > p:last-child {
+    max-width: 600px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 2;
+}
+
+
+/* 15. FOOTER */
+
+.site-footer {
+    min-height: 105px;
+    padding: 25px 7%;
+    background-color: var(--burgundy);
+    color: var(--cream);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.site-footer .logo,
+.site-footer .logo span {
+    color: var(--cream);
+}
+
+.site-footer .logo .logo-dot {
+    color: var(--gold);
+}
+
+.site-footer p,
+.site-footer > span {
+    color: #D8C9C4;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+
+/* 16. RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .hero {
+        padding-left: 7%;
+        padding-right: 7%;
+        gap: 35px;
+    }
+
+    .dataset-section {
+        padding-left: 7%;
+        padding-right: 7%;
+        gap: 35px;
+    }
+
+    .statistics-section {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+    .statistics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat-card:nth-child(2) {
+        border-right: none;
+        margin-right: 0;
+    }
+
+    .stat-card:nth-child(3),
+    .stat-card:nth-child(4) {
+        border-top: 1px solid rgba(245, 239, 229, 0.2);
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .site-header {
+        padding: 20px 6%;
+        flex-wrap: wrap;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .main-nav a {
+        font-size: 11px;
+    }
+
+    .header-label {
+        font-size: 8px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 65px 7% 55px;
+        gap: 35px;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .hero-image-placeholder {
+        min-height: 250px;
+    }
+
+    .hero-index {
+        right: 7%;
+    }
+
+    .statistics-section {
+        padding: 60px 7%;
+    }
+
+    .stat-card {
+        padding: 22px 12px 18px 0;
+        margin-right: 12px;
+    }
+
+    .stat-number {
+        font-size: 43px;
+    }
+
+    .stat-card p {
+        font-size: 10px;
+    }
+
+    .dataset-section {
+        grid-template-columns: 1fr;
+        padding: 65px 7%;
+        gap: 35px;
+    }
+
+    .dataset-panel {
+        padding: 21px;
+    }
+
+    .panel-heading {
+        align-items: flex-start;
+    }
+
+    .file-type-label {
+        font-size: 8px;
+    }
+
+    .about-section {
+        padding: 65px 7%;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 7%;
+        gap: 13px;
+    }
+
+}
+
