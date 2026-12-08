@@ -1,261 +1,387 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
-  <head>
+<head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width-device-width, initial-scale=1.0">
-    <meta name="description" content"A FIFA WorldCup Simulator with trustworthy data providing stochastic match results.">
-    <title>
-    FIFA World Cup Simulator
-    </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="A FIFA World Cup simulator using team ratings and probability to simulate an international football tournament.">
+
+    <title>World Cup Simulator</title>
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https:llfonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
     <link rel="stylesheet" href="css/style.css">
-  </head>
+</head>
 
-  <body>
-    <!---NAVIGATION--->
+
+<body>
+
+    <!-- Navigation -->
     <header class="site-header">
-      <a href="#" class="logo">THE<span>FIFA WORLD CUP</span> PROJECT<span class="logo.dot">.</span></a>
 
-      <nav class="main.nav">
-        <a href="#overview">Overview</a>
-        <a href="#datasets">Datasets</a>
-        <a href="#about">About</a>
-      </nav>
+        <a href="#" class="logo">
+            WORLD CUP <span>SIMULATOR</span><span class="logo-dot">.</span>
+        </a>
 
-      <div class="header-label">FIFA WorldCup Simulator</div>
+        <nav class="main-nav">
+            <a href="#overview">Overview</a>
+            <a href="#datasets">Team data</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="header-label">
+            FIFA WORLD CUP SIMULATOR
+        </div>
+
     </header>
 
+
     <main>
-    <!---hero--->
-      <section class="hero" id="overview">
 
-        <div class="hero-content">
-          <p class="eyebrow">
-            INTERNATIONAL FOOTBALL POWERED BY DATA 
-          </p>
+        <!-- Hero -->
+        <section class="hero" id="overview">
 
-          <h1>
-            Simulate the<br>
-            Road to <span>Glory</span>
-          </h1>
+            <div class="hero-content">
 
-          <p class="hero-description">
-            32 nations. 8 groups. Only ONE Champion.
+                <p class="eyebrow">
+                    INTERNATIONAL FOOTBALL · POWERED BY DATA
+                </p>
 
-            Run your own World Cup tournament using team
-            ratings and actual probability. Follow every match, 
-            track the standings and discover who comes out on top!
-          </p>
+                <h1>
+                    Simulate the<br>
+                    road to <span>glory.</span>
+                </h1>
 
-          <a href="#datasets" class="primary-button">
-            Start a simulation <span>click here</span>
-          </a>
-        </div>
+                <p class="hero-description">
+                    32 nations. 8 groups. One champion.
 
-        <div class="hero-visual">
+                    Run your own World Cup tournament using team
+                    ratings and probability. Follow every match,
+                    track the standings and discover who comes out on top.
+                </p>
 
-            <div class="hero-image-placeholder">
-              <span class="illustraton-label">
-                FOOTBALL ILLUSTRATION
-              </span>
+                <a href="#datasets" class="primary-button">
+                    Start a simulation <span>↗</span>
+                </a>
 
-              <span class="football-symbol">⚽</span>
-        </div>
-
-        <p class="image-caption">
-          Every match has a story. And every result has a probability behind it.
-        </p>
-        </div>
-      </section>
+            </div>
 
 
+            <div class="hero-visual">
 
-    <!---tournament format--->
-      <section class="statistics section">
+                <div class="hero-image-placeholder">
+                    <span class="illustration-label">
+                        FOOTBALL ILLUSTRATION
+                    </span>
 
-        <div class="section heading">
-          <p class="eyebrow">
-            THE TOURNAMENT FORMAT
-          </p>
+                    <span class="football-symbol">⚽</span>
+                </div>
 
-          <h2>One tournament. With every possibility.</h2>
+                <p class="image-caption">
+                    Every match has a story. Every result has a probability.
+                </p>
 
-          <p>Explore the structure of the competition before running your simulation.</p>
-        </div>
-
-        <div class="statistics-grid">
-
-          <article class="stat-card">
-            <span class="stat-number">32</span>
-            <span class="stat-label">TEAMS</span>
-            <p> International teams all compete for the title of FIFA WC Winner.</p>
-          </article>
-
-        <article class="stat-card">
-          <span class="stat-number">08</span>
-          <span class="stat-label">GROUPS</span>
-          <p>Four teams are drawn into each group.</p>
-        </article>
-
-        <article class="stat-card">
-          <span class="stat-number">48</span>
-          <span class="stat-label">GROUP MATCHES</span>
-          <p>Every team plays the other three in its group.</p>
-        </article>
-
-        <article class="stat-card">
-          <span class="stat-number">01</span>
-          <span class="stat-label">CHAMPION</span>
-          <p>One team progresses all the way to victory.</p>
-        </article>
-        </div>
-      </section>
+            </div>
 
 
-    <!---dataset selection--->
-      <section class="dataset-section" id="datasets">
+            <div class="hero-index">
+                YOUR TOURNAMENT STARTS HERE
+            </div>
+
+        </section>
 
 
-        <div class="dataset-intro">
 
-          <p class="eyebrow">
-            STEP 01: TEAM DATA
-          </p>
+        <!-- Tournament format -->
+        <section class="statistics-section">
 
-          <h2>
-            Choose your <br>
-            starting line-up.
-          </h2>
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    THE TOURNAMENT FORMAT
+                </p>
+
+                <h2>One tournament. Every possibility.</h2>
+
+                <p>
+                    Explore the structure of the competition before
+                    running your simulation.
+                </p>
+
+            </div>
+
+
+            <div class="statistics-grid">
+
+                <article class="stat-card">
+                    <span class="stat-number">32</span>
+                    <span class="stat-label">TEAMS</span>
+                    <p>International teams compete for the title.</p>
+                </article>
+
+
+                <article class="stat-card">
+                    <span class="stat-number">08</span>
+                    <span class="stat-label">GROUPS</span>
+                    <p>Four teams are drawn into each group.</p>
+                </article>
+
+
+                <article class="stat-card">
+                    <span class="stat-number">48</span>
+                    <span class="stat-label">GROUP MATCHES</span>
+                    <p>Every team plays the other three in its group.</p>
+                </article>
+
+
+                <article class="stat-card">
+                    <span class="stat-number">01</span>
+                    <span class="stat-label">CHAMPION</span>
+                    <p>One team progresses all the way to victory.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Dataset selection -->
+        <section class="dataset-section" id="datasets">
+
+
+            <div class="dataset-intro">
+
+                <p class="eyebrow">
+                    STEP 01 · TEAM DATA
+                </p>
+
+                <h2>
+                    Choose your<br>
+                    starting line-up.
+                </h2>
+
+                <p>
+                    Select a prepared team dataset or upload your own
+                    CSV file. Your chosen data will determine the
+                    teams and ratings used in the simulation.
+                </p>
+
+            </div>
+
+
+
+            <div class="dataset-panel">
+
+
+                <!-- Panel heading -->
+                <div class="panel-heading">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            DATASET SELECTION
+                        </p>
+
+                        <h3>Select your team data</h3>
+
+                    </div>
+
+                    <span class="file-type-label">
+                        CSV FILES ONLY
+                    </span>
+
+                </div>
+
+
+
+                <!-- Suggested datasets -->
+                <div class="suggested-datasets">
+
+
+                    <button
+                        class="dataset-option"
+                        type="button"
+                        data-file="data/32Round_WC2026.csv"
+                    >
+
+                        <span class="dataset-icon">🏆</span>
+
+                        <span class="dataset-details">
+
+                            <strong>2026 World Cup</strong>
+
+                            <small>
+                                32-team tournament dataset
+                            </small>
+
+                        </span>
+
+                        <span class="dataset-arrow">↗</span>
+
+                    </button>
+
+
+
+                    <button
+                        class="dataset-option"
+                        type="button"
+                        data-file="data/teams.csv"
+                    >
+
+                        <span class="dataset-icon">📊</span>
+
+                        <span class="dataset-details">
+
+                            <strong>Team data test file</strong>
+
+                            <small>
+                                Small dataset for testing CSV validation
+                            </small>
+
+                        </span>
+
+                        <span class="dataset-arrow">↗</span>
+
+                    </button>
+
+
+                </div>
+
+
+
+                <!-- Dataset selection feedback -->
+                <div
+                    class="selection-feedback"
+                    id="selection-feedback"
+                    aria-live="polite"
+                >
+                    No dataset selected yet.
+                </div>
+
+
+
+                <!-- Divider -->
+                <div class="upload-divider">
+                    <span>OR UPLOAD YOUR OWN DATA</span>
+                </div>
+
+
+
+                <!-- CSV upload -->
+                <label class="upload-area" for="csv-upload">
+
+                    <span class="upload-icon">↑</span>
+
+                    <strong>
+                        Drop your CSV file here
+                    </strong>
+
+                    <span>
+                        or <span class="browse-text">browse your files</span>
+                    </span>
+
+                    <small>
+                        Accepted format: .csv
+                    </small>
+
+                </label>
+
+
+                <input
+                    type="file"
+                    id="csv-upload"
+                    accept=".csv,text/csv"
+                    hidden
+                >
+
+
+
+                <!-- Upload feedback -->
+                <div
+                    class="upload-feedback"
+                    id="upload-feedback"
+                    aria-live="polite"
+                >
+                    No file uploaded.
+                </div>
+
+
+
+                <!-- Continue -->
+                <button
+                    class="continue-button"
+                    id="continue-button"
+                    disabled
+                >
+                    Continue to team data <span>→</span>
+                </button>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- About -->
+        <section class="about-section" id="about">
+
+            <p class="eyebrow">
+                ABOUT THE SIMULATOR
+            </p>
+
+            <h2>
+                Where football<br>
+                meets <span>probability.</span>
+            </h2>
+
+            <p>
+                This simulator uses team ratings and probability
+                to generate match outcomes, calculate group standings
+                and determine progression through the knockout stages.
+
+                The aim is to explore how differences in team strength
+                influence tournament outcomes, while preserving the
+                unpredictability of football.
+            </p>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <a href="#" class="logo">
+            WORLD CUP <span>SIMULATOR</span><span class="logo-dot">.</span>
+        </a>
 
         <p>
-          Select a prepared team dataset or upload your own 
-          CSV file. Your chosen dat will determine the 
-          teams and ratings used in the simulation.
+            FOOTBALL · DATA · PROBABILITY
         </p>
 
-        </div>
+        <span>
+            INDEPENDENT SIMULATION PROJECT
+        </span>
 
-        <div class="dataset-panel">
-          <!---panel heading--->
-          <div class="panel-heading">
-            <div>
-              <p class="eyebrow">
-                DATASET SELECTION
-              </p>
-
-              <h3>Select your team data</h3>
-            </div>
-            <span class="file-type-label">
-              CSV FILES ONLY
-            </span>
-          </div>
+    </footer>
 
 
-          <!---SUGGESTED datasets--->
-          <div class="suggested-datasets">
 
-            <button
-              class="dataset-option"
-              type="button"
-              data-file="data/32Round_WC2026.csv"
-            >
-              <span class="dataset-icon">🏆</span>
-              <span class="dataset-details">
-                <strong>2026 World Cup</strong>
-                <small> 32-team tournament dataset</small>
-              </span>
-                <span class="dataset-arrow">click here</span>
-            </button>
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
 
-            <button
-              class="dataset-option"
-              type="button"
-              data-file=data/teams.csv"
-            >
-              <span class="dataset-icon">📊</span>
-              <span class="dataset-details">
-                <strong>Team data test file</strong>
-                <small>
-                  Small dataset for testing CSV validation
-                </small>
-              </span>
-            </button>
-          </div>
+</body>
 
-          <!---dataset selection feedback--->
-          <div class="selection-feedback"
-            id="selection-feedback"
-            aria-live="polite"
-          >
-            No dataset selected yet.
-          </div>
-
-          <!---divider--->
-          <div class="upload-divider">
-            <span>OR UPLOAD YOUR OWN DATA</span>
-          </div>
-
-
-          <!--- csv upload--->
-          <label class="upload-area" for="csv-upload">
-
-            <span class="upload-icon">arrowupICON</span>
-            <strong>
-              Drop your CSV file here
-            </strong>
-            <span>
-              or <span class="browse-text">browse your files</span>
-            </span>
-            <small>
-              Accepted format: csv
-            </small>
-          </label>
-
-          <input
-            type="file"
-            id="csv-upload"
-            accept=".csv,text/csv"
-            hidden
-            >
-
-          <!---uppload feedback--->
-          <div
-            class="upload-feedback"
-            id="upload-feedback"
-            aria-live="polite"
-          >
-            No file uploaded.
-          </
-          </div>
-
-          <!--continue-->
-          <button
-            class="continue-button"
-            id="continue-button"
-            disabled
-          >
-            Continue to deam data <span>rightarrowICON</span>
-          </button>
-        </div>
-      </section>
-
-      <!--about-->
-
-      <section class="about-section" id="about">
-        <p class="eyebrow">
-          ABOUT THE SIMULATOR
-        </p>
-
-        <h2>
-          Where football <br>
-          meets <span>probability.</span>
-        </h2>
-  </main>
-  
-
-
-    
-  </body>
+</html>
