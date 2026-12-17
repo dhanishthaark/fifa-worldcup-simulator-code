@@ -98,6 +98,7 @@ input {
     padding: 3px 0;
 }
 
+
 .y2k-ticker-text {
     display: inline-block;
 
@@ -106,26 +107,20 @@ input {
     font-size: 13px;
     font-weight: bold;
 
-    animation: scroll-left-to-right 14s linear infinite;
+    /* Updated animation name */
+    animation: scroll-right-to-left 14s linear infinite;
 }
 
-.y2k-ticker-wrap:hover .y2k-ticker-text {
-    animation-play-state: paused;
-}
-
-.header-divider {
-    flex-basis: 100%;
-    margin: 2px 0 0 0;
-}
-
-@keyframes scroll-left-to-right {
+/* Reversed keyframes: starts off-screen right (100vw) and exits off-screen left (-100%) */
+@keyframes scroll-right-to-left {
     0% {
-        transform: translateX(-100%);
-    }
-    100% {
         transform: translateX(100vw);
     }
+    100% {
+        transform: translateX(-100%);
+    }
 }
+
 
 
 /* 3. GENERAL HEADINGS */
