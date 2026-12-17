@@ -66,6 +66,68 @@ input {
 }
 
 
+/* Y2K Left-to-Right Scrolling Banner */
+.y2k-ticker-wrap {
+    flex-basis: 100%;
+    display: flex;
+    align-items: center;
+
+    background-color: #000000;
+    border: 2px inset #ffffff;
+    overflow: hidden;
+}
+
+.y2k-ticker-label {
+    padding: 4px 8px;
+
+    background-color: #000080;
+    color: #ffffff;
+    border-right: 2px outset #ffffff;
+
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+    z-index: 2;
+}
+
+.y2k-ticker-track {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 3px 0;
+}
+
+.y2k-ticker-text {
+    display: inline-block;
+
+    color: #00ff00;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 13px;
+    font-weight: bold;
+
+    animation: scroll-left-to-right 14s linear infinite;
+}
+
+.y2k-ticker-wrap:hover .y2k-ticker-text {
+    animation-play-state: paused;
+}
+
+.header-divider {
+    flex-basis: 100%;
+    margin: 2px 0 0 0;
+}
+
+@keyframes scroll-left-to-right {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(100vw);
+    }
+}
+
+
 /* 3. GENERAL HEADINGS */
 
 h1,
