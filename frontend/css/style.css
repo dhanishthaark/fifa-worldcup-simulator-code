@@ -142,6 +142,28 @@ input {
 .g-yellow { color: #f3c518; text-shadow: 1px 1px 0px #555555; }
 .g-green  { color: #30a72f; }
 
+/* MySpace-style Module Boxes */
+.hero,
+.about-section {
+    max-width: 650px;
+    background-color: #ffffff;
+    border: 2px solid #6699cc;
+    padding: 12px 15px;
+    margin: 20px 4px;
+}
+
+.hero h1,
+.about-section h2 {
+    background-color: #ffcc99;
+    color: #cc6600;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 4px 8px;
+    margin: -12px -15px 12px -15px;
+    border-bottom: 1px dashed #ff6600;
+}
+
 
 
 /* 3. GENERAL HEADINGS */
