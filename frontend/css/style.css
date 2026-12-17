@@ -55,16 +55,6 @@ input {
     font-size: 18px;
     font-weight: bold;
 }
- .google-vibe {
-    text-decoration: none;
-    letter-spacing: -1px;
-    font-size: 22px;
-    text-shadow: 1px 1px 0px #ffffff;
-}
-.g-blue   { color: #0039b6; }
-.g-red    { color: #c41200; }
-.g-yellow { color: #f3c518; text-shadow: 1px 1px 0px #555555; }
-.g-green  { color: #30a72f; }
 
 
 .main-nav {
@@ -141,6 +131,16 @@ input {
         transform: translateX(-100%);
     }
 }
+ .google-vibe {
+    text-decoration: none;
+    letter-spacing: -1px;
+    font-size: 22px;
+    text-shadow: 1px 1px 0px #ffffff;
+}
+.g-blue   { color: #0039b6; }
+.g-red    { color: #c41200; }
+.g-yellow { color: #f3c518; text-shadow: 1px 1px 0px #555555; }
+.g-green  { color: #30a72f; }
 
 
 
